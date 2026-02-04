@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\ResultPattern\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EA8FCFC8-14EB-37BD-10A9-17D51B2B156B}|ResultPattern\\ResultPattern.csproj|c:\\users\\user\\source\\repos\\resultpattern\\resultpattern\\common\\result\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA8FCFC8-14EB-37BD-10A9-17D51B2B156B}|ResultPattern\\ResultPattern.csproj|solutionrelative:resultpattern\\common\\result\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA8FCFC8-14EB-37BD-10A9-17D51B2B156B}|ResultPattern\\ResultPattern.csproj|c:\\users\\user\\source\\repos\\resultpattern\\resultpattern\\common\\result\\abstractions\\iresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA8FCFC8-14EB-37BD-10A9-17D51B2B156B}|ResultPattern\\ResultPattern.csproj|solutionrelative:resultpattern\\common\\result\\abstractions\\iresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA8FCFC8-14EB-37BD-10A9-17D51B2B156B}|ResultPattern\\ResultPattern.csproj|c:\\users\\user\\source\\repos\\resultpattern\\resultpattern\\common\\result\\error.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA8FCFC8-14EB-37BD-10A9-17D51B2B156B}|ResultPattern\\ResultPattern.csproj|solutionrelative:resultpattern\\common\\result\\error.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA8FCFC8-14EB-37BD-10A9-17D51B2B156B}|ResultPattern\\ResultPattern.csproj|c:\\users\\user\\source\\repos\\resultpattern\\resultpattern\\common\\auditableentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA8FCFC8-14EB-37BD-10A9-17D51B2B156B}|ResultPattern\\ResultPattern.csproj|solutionrelative:resultpattern\\common\\auditableentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA8FCFC8-14EB-37BD-10A9-17D51B2B156B}|ResultPattern\\ResultPattern.csproj|c:\\users\\user\\source\\repos\\resultpattern\\resultpattern\\common\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA8FCFC8-14EB-37BD-10A9-17D51B2B156B}|ResultPattern\\ResultPattern.csproj|solutionrelative:resultpattern\\common\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA8FCFC8-14EB-37BD-10A9-17D51B2B156B}|ResultPattern\\ResultPattern.csproj|c:\\users\\user\\source\\repos\\resultpattern\\resultpattern\\common\\result\\errorkindenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA8FCFC8-14EB-37BD-10A9-17D51B2B156B}|ResultPattern\\ResultPattern.csproj|solutionrelative:resultpattern\\common\\result\\errorkindenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA8FCFC8-14EB-37BD-10A9-17D51B2B156B}|ResultPattern\\ResultPattern.csproj|c:\\users\\user\\source\\repos\\resultpattern\\resultpattern\\common\\abstractions\\domainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA8FCFC8-14EB-37BD-10A9-17D51B2B156B}|ResultPattern\\ResultPattern.csproj|solutionrelative:resultpattern\\common\\abstractions\\domainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Result.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\ResultPattern\\ResultPattern\\Common\\Result\\Result.cs",
+              "RelativeDocumentMoniker": "ResultPattern\\Common\\Result\\Result.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\ResultPattern\\ResultPattern\\Common\\Result\\Result.cs",
+              "RelativeToolTip": "ResultPattern\\Common\\Result\\Result.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T00:03:15.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Error.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\ResultPattern\\ResultPattern\\Common\\Result\\Error.cs",
+              "RelativeDocumentMoniker": "ResultPattern\\Common\\Result\\Error.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\ResultPattern\\ResultPattern\\Common\\Result\\Error.cs",
+              "RelativeToolTip": "ResultPattern\\Common\\Result\\Error.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwBEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T23:46:27.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ErrorKindEnum.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\ResultPattern\\ResultPattern\\Common\\Result\\ErrorKindEnum.cs",
+              "RelativeDocumentMoniker": "ResultPattern\\Common\\Result\\ErrorKindEnum.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\ResultPattern\\ResultPattern\\Common\\Result\\ErrorKindEnum.cs",
+              "RelativeToolTip": "ResultPattern\\Common\\Result\\ErrorKindEnum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T23:45:32.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IResult.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\ResultPattern\\ResultPattern\\Common\\Result\\Abstractions\\IResult.cs",
+              "RelativeDocumentMoniker": "ResultPattern\\Common\\Result\\Abstractions\\IResult.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\ResultPattern\\ResultPattern\\Common\\Result\\Abstractions\\IResult.cs",
+              "RelativeToolTip": "ResultPattern\\Common\\Result\\Abstractions\\IResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T23:44:35.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Entity.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\ResultPattern\\ResultPattern\\Common\\Entity.cs",
+              "RelativeDocumentMoniker": "ResultPattern\\Common\\Entity.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\ResultPattern\\ResultPattern\\Common\\Entity.cs",
+              "RelativeToolTip": "ResultPattern\\Common\\Entity.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwBAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T23:42:32.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuditableEntity.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\ResultPattern\\ResultPattern\\Common\\AuditableEntity.cs",
+              "RelativeDocumentMoniker": "ResultPattern\\Common\\AuditableEntity.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\ResultPattern\\ResultPattern\\Common\\AuditableEntity.cs",
+              "RelativeToolTip": "ResultPattern\\Common\\AuditableEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T23:42:29.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DomainEvent.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\ResultPattern\\ResultPattern\\Common\\Abstractions\\DomainEvent.cs",
+              "RelativeDocumentMoniker": "ResultPattern\\Common\\Abstractions\\DomainEvent.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\ResultPattern\\ResultPattern\\Common\\Abstractions\\DomainEvent.cs",
+              "RelativeToolTip": "ResultPattern\\Common\\Abstractions\\DomainEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T23:31:34.367Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
